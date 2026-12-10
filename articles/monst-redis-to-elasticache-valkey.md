@@ -3,7 +3,8 @@ title: "モンストのデータセンターの Redis を Amazon ElastiCache (Va
 emoji: "🧰"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["AWS", "ElastiCache", "Valkey", "Redis", "Resque"]
-published: false
+published: true
+published_at: 2026-12-13 00:00
 publication_name: "mixi"
 ---
 :::message
