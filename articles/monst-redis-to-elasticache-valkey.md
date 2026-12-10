@@ -6,6 +6,9 @@ topics: ["AWS", "ElastiCache", "Valkey", "Redis", "Resque"]
 published: false
 publication_name: "mixi"
 ---
+:::message
+この記事は [MIXI DEVELOPERS Advent Calendar 2026](https://qiita.com/advent-calendar/2026/mixi) の13日目の記事です。
+:::
 
 ## はじめに
 
