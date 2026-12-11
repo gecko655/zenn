@@ -34,7 +34,7 @@ A10 は、[A10 Networks](https://www.a10networks.com/) 社が提供するロー�
 モンストでは、 アプリケーションサーバー (App) のロードバランサとしてだけではなく、 DC Redis への enqueue 側の負荷分散にも、この A10 を使っていました。App サーバーは A10 の VIP（Virtual IP、A10 が公開する仮想的な接続先アドレス）に対して接続し、A10 が背後の DC Redis の各プロセスへ振り分ける構成になっていました。図にすると次のような構成です。
 
 ```mermaid
-flowchart TD
+flowchart LR
   Client["ユーザー端末<br>（モンストアプリ）"]
 
   A10App["A10 LB<br>（App 用 VIP）"]
@@ -153,7 +153,7 @@ ElastiCache を何クラスタ用意すればよいかは、1クラスタあた�
 以上を踏まえると、移行の途中経過では、DC Redis と ElastiCache が Route 53 の Weighted Routing 配下で共存する、次のような構成になります。
 
 ```mermaid
-flowchart TD
+flowchart LR
   Client["ユーザー端末<br>（モンストアプリ）"]
 
   A10App["A10 LB<br>（App 用 VIP）"]
